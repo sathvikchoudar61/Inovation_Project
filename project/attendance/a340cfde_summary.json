@@ -1,0 +1,16 @@
+{
+  "class_id": "a340cfde",
+  "class_name": "zum",
+  "date": "2026-04-08",
+  "start_time": "00:00",
+  "end_time": "23:59",
+  "finalized_at": "2026-04-08T09:27:44.380977",
+  "present_count": 2,
+  "absent_count": 0,
+  "auto_marked_absent_count": 0,
+  "present_students": [
+    "bhavish",
+    "sathvik"
+  ],
+  "absent_students": []
+}

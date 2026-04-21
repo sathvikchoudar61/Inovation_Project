@@ -1,0 +1,4 @@
+opencv-python
+Pillow
+face-recognition
+PyQt5
